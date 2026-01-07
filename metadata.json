@@ -1,0 +1,7 @@
+{
+  "name": "SkillExchange",
+  "description": "A Google-style marketplace for trading skills, featuring AI-powered image editing and deep visual analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
